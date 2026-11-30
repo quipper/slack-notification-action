@@ -17,9 +17,6 @@ importers:
       '@slack/web-api':
         specifier: 8.5.0
         version: 8.5.0
-      graphql:
-        specifier: 16.15.0
-        version: 16.15.0
     devDependencies:
       '@biomejs/biome':
         specifier: 2.6.8
@@ -54,6 +51,12 @@ importers:
       '@vercel/ncc':
         specifier: 0.45.0
         version: 0.45.0
+      graphql:
+        specifier: 16.15.0
+        version: 16.15.0
+      graphql-17:
+        specifier: npm:graphql@17.1.0
+        version: graphql@17.1.0
       pnpm:
         specifier: 11.29.0
         version: 11.29.0
@@ -1536,6 +1539,10 @@ packages:
   graphql@16.15.0:
     resolution: {integrity: sha512-32kz9FecohDiC/tgcViwnRXM7HFBVTPiW7pHO+DikKOI5KjhU/jNULOReXsrFqt2WAYbE9xFXsTffJw6iTO8qw==}
     engines: {node: ^12.22.0 || ^14.16.0 || ^16.0.0 || >=17.0.0}
+
+  graphql@17.1.0:
+    resolution: {integrity: sha512-JKCOa7rSQNrket/JFhuua86hljUO+IIpyUHfKxlKD6FEfbrLX8jc1FDrA0KPKI+s8OspBCF/5npYccAICHXPpQ==}
+    engines: {node: ^22.0.0 || ^24.0.0 || >=26.0.0}
 
   has-flag@4.0.0:
     resolution: {integrity: sha512-EykJT/Q1KjTWctppgIAgfSO0tKVuZUjhgMr17kqTumMl6Afv3EISleU7qZUzoXDFTAHTDC4NOoG/ZxU3EvlMPQ==}
@@ -4059,6 +4066,8 @@ snapshots:
       ws: 8.19.0
 
   graphql@16.15.0: {}
+
+  graphql@17.1.0: {}
 
   has-flag@4.0.0: {}
 

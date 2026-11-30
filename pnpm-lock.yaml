@@ -23,7 +23,7 @@ importers:
         version: 2.6.8
       '@graphql-codegen/cli':
         specifier: 6.3.1
-        version: 6.3.1(@types/node@24.19.2)(graphql-sock@1.0.1(graphql@16.15.0))(graphql@16.15.0)(supports-color@7.2.0)(typescript@5.9.3)
+        version: 6.3.1(@types/node@24.19.2)(graphql-sock@1.0.1(graphql@16.15.0))(graphql@16.15.0)(supports-color@7.2.0)(typescript@6.0.3)
       '@graphql-codegen/import-types-preset':
         specifier: 3.0.1
         version: 3.0.1(graphql@16.15.0)(supports-color@7.2.0)
@@ -61,8 +61,8 @@ importers:
         specifier: 11.29.0
         version: 11.29.0
       typescript:
-        specifier: 5.9.3
-        version: 5.9.3
+        specifier: 6.0.3
+        version: 6.0.3
       vitest:
         specifier: 5.1.1
         version: 5.1.1(@types/node@24.19.2)(vite@8.4.0(@types/node@24.19.2)(jiti@2.5.1)(yaml@2.4.2))
@@ -2165,8 +2165,8 @@ packages:
     resolution: {integrity: sha512-t0rzBq87m3fVcduHDUFhKmyyX+9eo6WQjZvf51Ea/M0Q7+T374Jp1aUiyUl0GKxp8M/OETVHSDvmkyPgvX+X2w==}
     engines: {node: '>=10'}
 
-  typescript@5.9.3:
-    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
+  typescript@6.0.3:
+    resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
     engines: {node: '>=14.17'}
     hasBin: true
 
@@ -2828,7 +2828,7 @@ snapshots:
       graphql: 16.15.0
       tslib: 2.8.1
 
-  '@graphql-codegen/cli@6.3.1(@types/node@24.19.2)(graphql-sock@1.0.1(graphql@16.15.0))(graphql@16.15.0)(supports-color@7.2.0)(typescript@5.9.3)':
+  '@graphql-codegen/cli@6.3.1(@types/node@24.19.2)(graphql-sock@1.0.1(graphql@16.15.0))(graphql@16.15.0)(supports-color@7.2.0)(typescript@6.0.3)':
     dependencies:
       '@babel/generator': 7.28.5
       '@babel/template': 7.27.2
@@ -2849,11 +2849,11 @@ snapshots:
       '@inquirer/prompts': 7.8.4(@types/node@24.19.2)
       '@whatwg-node/fetch': 0.10.13
       chalk: 4.1.2
-      cosmiconfig: 9.0.0(typescript@5.9.3)
+      cosmiconfig: 9.0.0(typescript@6.0.3)
       debounce: 2.2.0
       detect-indent: 6.1.0
       graphql: 16.15.0
-      graphql-config: 5.1.6(@types/node@24.19.2)(graphql@16.15.0)(typescript@5.9.3)
+      graphql-config: 5.1.6(@types/node@24.19.2)(graphql@16.15.0)(typescript@6.0.3)
       is-glob: 4.0.3
       jiti: 2.5.1
       json-to-pretty-yaml: 1.2.2
@@ -3850,23 +3850,23 @@ snapshots:
 
   convert-source-map@2.0.0: {}
 
-  cosmiconfig@8.3.6(typescript@5.9.3):
+  cosmiconfig@8.3.6(typescript@6.0.3):
     dependencies:
       import-fresh: 3.3.0
       js-yaml: 4.1.0
       parse-json: 5.2.0
       path-type: 4.0.0
     optionalDependencies:
-      typescript: 5.9.3
+      typescript: 6.0.3
 
-  cosmiconfig@9.0.0(typescript@5.9.3):
+  cosmiconfig@9.0.0(typescript@6.0.3):
     dependencies:
       env-paths: 2.2.1
       import-fresh: 3.3.0
       js-yaml: 4.1.0
       parse-json: 5.2.0
     optionalDependencies:
-      typescript: 5.9.3
+      typescript: 6.0.3
 
   cross-fetch@3.1.8:
     dependencies:
@@ -4026,7 +4026,7 @@ snapshots:
       merge2: 1.4.1
       slash: 3.0.0
 
-  graphql-config@5.1.6(@types/node@24.19.2)(graphql@16.15.0)(typescript@5.9.3):
+  graphql-config@5.1.6(@types/node@24.19.2)(graphql@16.15.0)(typescript@6.0.3):
     dependencies:
       '@graphql-tools/graphql-file-loader': 8.1.12(graphql@16.15.0)
       '@graphql-tools/json-file-loader': 8.0.26(graphql@16.15.0)
@@ -4034,7 +4034,7 @@ snapshots:
       '@graphql-tools/merge': 9.1.7(graphql@16.15.0)
       '@graphql-tools/url-loader': 9.0.6(@types/node@24.19.2)(graphql@16.15.0)
       '@graphql-tools/utils': 11.0.0(graphql@16.15.0)
-      cosmiconfig: 8.3.6(typescript@5.9.3)
+      cosmiconfig: 8.3.6(typescript@6.0.3)
       graphql: 16.15.0
       jiti: 2.5.1
       minimatch: 10.2.4
@@ -4613,7 +4613,7 @@ snapshots:
 
   type-fest@0.21.3: {}
 
-  typescript@5.9.3: {}
+  typescript@6.0.3: {}
 
   ua-parser-js@1.0.37: {}
 
